@@ -17,15 +17,33 @@
 
   <meta name="author" content="Factor BI">
   <link rel="shortcut icon" href="../../img/favicon.ico">
-  <title>Power BI con Microsip</title>
-  <meta name="description" content="Conecta Power BI a la base Firebird de Microsip por ODBC: checklist, driver 32 o 64 bits, cadena de conexión, query de ventas y errores comunes.">
+  <title>Power BI con Microsip: conexión por ODBC | Factor BI</title>
+  <meta name="description" content="Guía de Factor BI para conectar Power BI a la base Firebird de Microsip por ODBC: driver 32 o 64 bits, cadena de conexión, query de ventas y errores comunes.">
   <link rel="canonical" href="https://factorbi.github.io/microsip/power-bi/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Factor BI">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://factorbi.github.io/microsip/power-bi/">
+  <meta property="og:title" content="Power BI con Microsip: conexión por ODBC | Factor BI">
+  <meta property="og:description" content="Guía de Factor BI para conectar Power BI a la base Firebird de Microsip por ODBC: driver 32 o 64 bits, cadena de conexión, query de ventas y errores comunes.">
+  <meta property="og:image" content="https://factorbi.github.io/img/og-power-bi-microsip.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Power BI con Microsip, guía de Factor BI: Microsip en Firebird, driver ODBC y Power BI, y los 3 detalles que deben coincidir.">
+  <meta property="article:published_time" content="2026-11-06">
+  <meta property="article:modified_time" content="2026-11-28">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Power BI con Microsip: conexión por ODBC | Factor BI">
+  <meta name="twitter:description" content="Guía de Factor BI para conectar Power BI a la base Firebird de Microsip por ODBC: driver 32 o 64 bits, cadena de conexión, query de ventas y errores comunes.">
+  <meta name="twitter:image" content="https://factorbi.github.io/img/og-power-bi-microsip.png">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Power BI con Microsip: conexión por ODBC paso a paso",
-  "description": "Conecta Power BI a la base Firebird de Microsip por ODBC: checklist, driver 32 o 64 bits, cadena de conexión, query de ventas y errores comunes.",
+  "description": "Guía de Factor BI para conectar Power BI a la base Firebird de Microsip por ODBC: driver 32 o 64 bits, cadena de conexión, query de ventas y errores comunes.",
+  "image": "https://factorbi.github.io/img/og-power-bi-microsip.png",
   "inLanguage": "es-MX",
   "datePublished": "2026-11-06",
   "dateModified": "2026-11-28",
@@ -296,6 +314,11 @@
 <p>Esta guía está pensada para que la sigas con un asistente de IA. Pásale este link a ChatGPT, Claude o Gemini y pídele que te acompañe paso a paso; si no puede abrir links, copia y pega la página. El asistente te guía, pero los pasos los haces tú en tu PC, y al final cuadras el total contra el reporte Margen de utilidad de Microsip.</p>
 </div>
 <p>Guía escrita por <a href="https://www.factorbi.com/es/reportes-microsip">Factor BI</a>. Hacemos reportes y dashboards para empresas que usan Microsip. Si prefieres que lo hagamos por ti, ve a <a href="#cuando-ya-no-alcanza">Cuando ya no alcanza</a>.</p>
+<p>Hay dos formas de unir Microsip con tus reportes:</p>
+<ol>
+<li><strong>Power BI por ODBC</strong>, que es esta guía: sirve bien para una base de datos, un analista y reportes que se actualizan una vez al día.</li>
+<li><strong>Vansync de Factor BI</strong>: sincroniza todas tus bases de Microsip a la nube de AWS, las une en un solo lugar y te suscribes a <a href="https://www.factorbi.com/es/reportes-microsip"><u>dashboards ya hechos</u></a>. Es para varias empresas, sucursales con su propia base o históricos partidos.</li>
+</ol>
 <p>Microsip guarda su información en Firebird, y Power BI no trae un conector nativo para Firebird. La forma de unirlos es un driver ODBC. Funciona, y lo usan muchas empresas, pero tiene tres detalles que casi nadie explica: el driver tiene que coincidir con tu versión de Firebird, tiene que coincidir con los bits de Power BI o de Excel, y el query tiene que saber qué ventas contar y cuáles no. Aquí están los tres.</p>
 <p>Casi todos los tutoriales de Power BI parten de un Excel: bajas reportes de Microsip, los juntas en un archivo maestro y ese archivo lo cargas a Power BI. Así solo te ahorras el último paso, las gráficas. Esta guía conecta Power BI directo a la base de Microsip, para que nadie tenga que bajar reportes a mano.</p>
 <div class="admonition note">
