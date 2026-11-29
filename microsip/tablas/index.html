@@ -18,17 +18,34 @@
   <meta name="author" content="Factor BI">
   <link rel="shortcut icon" href="../../img/favicon.ico">
   <title>Tablas de Microsip</title>
-  <meta name="description" content="Diccionario de las 505 tablas de la base de datos de Microsip: descripción, tipo y módulo. Fíltralo en línea o descárgalo en CSV.">
+  <meta name="description" content="Diccionario de las 582 tablas de la base de datos de Microsip: descripción, tipo y módulo. Fíltralo en línea o descárgalo en CSV. | Factor BI">
   <link rel="canonical" href="https://factorbi.github.io/microsip/tablas/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Factor BI">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://factorbi.github.io/microsip/tablas/">
+  <meta property="og:title" content="Tablas de Microsip | Factor BI">
+  <meta property="og:description" content="Diccionario de las 582 tablas de la base de datos de Microsip: descripción, tipo y módulo. Fíltralo en línea o descárgalo en CSV. | Factor BI">
+  <meta property="og:image" content="https://factorbi.github.io/img/og-tablas-microsip.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Tablas de Microsip, diccionario de datos de Factor BI: todas las tablas de la base Firebird de Microsip con descripción, tipo y módulo.">
+  <meta property="article:published_time" content="2026-11-09">
+  <meta property="article:modified_time" content="2026-11-28">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tablas de Microsip | Factor BI">
+  <meta name="twitter:description" content="Diccionario de las 582 tablas de la base de datos de Microsip: descripción, tipo y módulo. Fíltralo en línea o descárgalo en CSV. | Factor BI">
+  <meta name="twitter:image" content="https://factorbi.github.io/img/og-tablas-microsip.png">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Tablas de la base de datos de Microsip",
-  "description": "Diccionario de las 505 tablas de la base de datos de Microsip: descripción, tipo y módulo. Fíltralo en línea o descárgalo en CSV.",
+  "description": "Diccionario de las 582 tablas de la base de datos de Microsip: descripción, tipo y módulo. Fíltralo en línea o descárgalo en CSV. | Factor BI",
   "inLanguage": "es-MX",
   "datePublished": "2026-11-09",
-  "dateModified": "2026-11-09",
+  "dateModified": "2026-11-28",
   "author": {
     "@type": "Organization",
     "name": "Factor BI",
@@ -321,7 +338,7 @@
 <p>Esta lista está pensada para que la uses con un asistente de IA. Pásale este link a ChatGPT, Claude o Gemini y pídele que te guíe para armar tu reporte: qué tablas usar y cómo unirlas. Si no puede abrir links, descarga el CSV y compártelo. Si tu reporte va a vivir en Power BI, sigue nuestra guía <a href="../power-bi/">Power BI con Microsip</a>. ¿Prefieres que lo armemos contigo?</p>
 <p class="fbi-note-cta"><a class="btn btn-neutral fbi-cta" href="https://www.factorbi.com/es/contact?utm_source=factorbi.github.io&amp;utm_medium=referral&amp;utm_campaign=microsip_docs" target="_blank" rel="noopener">Agenda una cita</a></p>
 </div>
-<p>Las 505 tablas de la base de datos de Microsip, agrupadas en 31 módulos. Filtra cada columna, ordena con un clic en el encabezado y descarga lo que filtraste en CSV.</p>
+<p>Las 582 tablas de la base de datos de Microsip, agrupadas en 37 módulos. Filtra cada columna, ordena con un clic en el encabezado y descarga lo que filtraste en CSV.</p>
 <div class="fbi-sheet-bar"><output id="fbi-count" aria-live="polite"></output><div class="fbi-btns"><button type="button" class="fbi-btn" id="fbi-clear">Quitar filtros</button><button type="button" class="fbi-btn fbi-btn-main" id="fbi-csv">Descargar CSV</button></div></div>
 <div class="fbi-sheet" id="fbi-sheet">
 <table>
@@ -333,8 +350,14 @@
 <tr id="ACUM_CUENTAS_CO_TEMP"><td>ACUM_CUENTAS_CO_TEMP</td><td></td><td></td><td>Contabilidad</td><td></td></tr>
 <tr id="ADUANAS"><td>ADUANAS</td><td></td><td>Catalogo</td><td>General</td><td></td></tr>
 <tr id="AGENTES"><td>AGENTES</td><td></td><td>Catalogo</td><td>Agentes</td><td></td></tr>
+<tr id="AJUSTES_CAPAS_SALINI"><td>AJUSTES_CAPAS_SALINI</td><td>Ajustes a las capas de costo del saldo inicial de inventario</td><td>Mov</td><td>Inventarios</td><td>Nueva</td></tr>
+<tr id="AJUSTES_DISCRETOS_SALINI"><td>AJUSTES_DISCRETOS_SALINI</td><td>Ajustes a series y lotes (discretos) del saldo inicial</td><td>Mov</td><td>Inventarios</td><td>Nueva</td></tr>
+<tr id="AJUSTES_TRASPASO_IN"><td>AJUSTES_TRASPASO_IN</td><td>Ajustes por diferencias al recibir traspasos de inventario</td><td>Mov</td><td>Inventarios</td><td>Nueva</td></tr>
 <tr id="ALMACENES"><td>ALMACENES</td><td></td><td>Catalogo</td><td>General</td><td></td></tr>
+<tr id="ALMACENES_ESPECIALES"><td>ALMACENES_ESPECIALES</td><td>Almacenes con uso especial (ej. consignación o tránsito)</td><td>Config</td><td>Inventarios</td><td>Nueva</td></tr>
 <tr id="ANTICIPOS_CC"><td>ANTICIPOS_CC</td><td>Anticipos Clientes</td><td>Mov</td><td>Por Cobrar</td><td>Parece que ya no se usa en las versiones nuevas de Microsip</td></tr>
+<tr id="APERTURAS_CAJAS_CHICAS"><td>APERTURAS_CAJAS_CHICAS</td><td>Aperturas y reposiciones de cajas chicas (Bancos &gt; Documentos &gt; Aperturas de cajas chicas)</td><td>Mov</td><td>Bancos</td><td>Nueva</td></tr>
+<tr id="APERTURAS_CAJAS_CHICAS_DET"><td>APERTURAS_CAJAS_CHICAS_DET</td><td>Detalle de aperturas de cajas chicas (gastos por comprobar)</td><td>Detalle</td><td>Bancos</td><td>Nueva</td></tr>
 <tr id="ARCHIVOS_ADJUNTOS"><td>ARCHIVOS_ADJUNTOS</td><td></td><td></td><td>General</td><td></td></tr>
 <tr id="ARTICULOS"><td>ARTICULOS</td><td></td><td>Catalogo</td><td>Artículos</td><td></td></tr>
 <tr id="ARTICULOS_CLIENTES"><td>ARTICULOS_CLIENTES</td><td></td><td></td><td>Artículos</td><td></td></tr>
@@ -343,17 +366,24 @@
 <tr id="ARTICULOS_VARIANTES"><td>ARTICULOS_VARIANTES</td><td></td><td></td><td>Artículos</td><td></td></tr>
 <tr id="ARTICULOS_WEB"><td>ARTICULOS_WEB</td><td></td><td></td><td>Artículos</td><td></td></tr>
 <tr id="ATRIBUTOS"><td>ATRIBUTOS</td><td></td><td>Campo Particular</td><td>General</td><td>son los campos extra</td></tr>
+<tr id="ATRIBUTOS_CAT_MER_LIB"><td>ATRIBUTOS_CAT_MER_LIB</td><td>Atributos de las categorías de Mercado Libre</td><td>Config</td><td>Sync-e</td><td>Nueva</td></tr>
 <tr id="ATRIB_ARTS_VARIANTES"><td>ATRIB_ARTS_VARIANTES</td><td></td><td></td><td>Artículos</td><td></td></tr>
 <tr id="AVISOS_INFONAVIT"><td>AVISOS_INFONAVIT</td><td></td><td></td><td>Nómina</td><td></td></tr>
 <tr id="BANCOS"><td>BANCOS</td><td>instituciones financieras</td><td>Maestro</td><td>Bancos</td><td></td></tr>
 <tr id="BENEFICIARIOS"><td>BENEFICIARIOS</td><td>Beneficiarios de pagos que van dentro de las polizas de egresos en contabilidad</td><td>Catalogo</td><td>Contabilidad</td><td></td></tr>
 <tr id="BITACORA"><td>BITACORA</td><td>cancelaciones del PV, peticiones y respuestas de timbrado y conexión a Banorte</td><td></td><td>N/A</td><td></td></tr>
+<tr id="BITACORA_DESGLOSE_DATOS"><td>BITACORA_DESGLOSE_DATOS</td><td>Bitácora del proceso de desglose de datos</td><td>Sys</td><td>N/A</td><td>Nueva</td></tr>
 <tr id="BOOKMARKS_REPORTES"><td>BOOKMARKS_REPORTES</td><td></td><td></td><td>N/A</td><td></td></tr>
 <tr id="CAJAS"><td>CAJAS</td><td></td><td>Catalogo</td><td>Punto Venta</td><td></td></tr>
 <tr id="CAJAS_CAJEROS"><td>CAJAS_CAJEROS</td><td></td><td></td><td>Punto Venta</td><td></td></tr>
+<tr id="CAJAS_CHICAS"><td>CAJAS_CHICAS</td><td>Catálogo de cajas chicas (Bancos &gt; Catálogos &gt; Cajas chicas)</td><td>Catalogo</td><td>Bancos</td><td>Nueva</td></tr>
 <tr id="CAJEROS"><td>CAJEROS</td><td></td><td>Catalogo</td><td>Punto Venta</td><td></td></tr>
+<tr id="CAMBIOS_PRECIOS"><td>CAMBIOS_PRECIOS</td><td>Cambios de precios (cabecero)</td><td>Mov</td><td>Compras</td><td>Nueva</td></tr>
+<tr id="CAMBIOS_PRECIOS_DET"><td>CAMBIOS_PRECIOS_DET</td><td>Detalle de los cambios de precios por artículo</td><td>Detalle</td><td>Compras</td><td>Nueva</td></tr>
+<tr id="CAMBIOS_PRECIOS_LISTAS_DET"><td>CAMBIOS_PRECIOS_LISTAS_DET</td><td>Listas de precios afectadas en cada cambio de precios</td><td>Detalle</td><td>Compras</td><td>Nueva</td></tr>
 <tr id="CAPAS_COSTOS"><td>CAPAS_COSTOS</td><td></td><td></td><td>Inventarios</td><td></td></tr>
 <tr id="CAPAS_PEDIMENTOS"><td>CAPAS_PEDIMENTOS</td><td></td><td></td><td>Inventarios</td><td></td></tr>
+<tr id="CAPAS_SALINI"><td>CAPAS_SALINI</td><td>Capas de costo del saldo inicial de inventario</td><td>Saldos</td><td>Inventarios</td><td>Nueva</td></tr>
 <tr id="CARGOS_PERIODICOS_CC"><td>CARGOS_PERIODICOS_CC</td><td></td><td></td><td>Por Cobrar</td><td></td></tr>
 <tr id="CENTROS_COSTO"><td>CENTROS_COSTO</td><td></td><td>Catalogo</td><td>Contabilidad</td><td></td></tr>
 <tr id="CERT_CFD_PROV"><td>CERT_CFD_PROV</td><td></td><td></td><td>Fiscal</td><td></td></tr>
@@ -369,6 +399,7 @@
 <tr id="CLIENTES"><td>CLIENTES</td><td></td><td>Catalogo</td><td>Clientes</td><td></td></tr>
 <tr id="COBRADORES"><td>COBRADORES</td><td></td><td>Catalogo</td><td>Agentes</td><td></td></tr>
 <tr id="COMANDOS_DISPOSITIVOS"><td>COMANDOS_DISPOSITIVOS</td><td></td><td>Config</td><td>Punto Venta</td><td></td></tr>
+<tr id="COMANDOS_PROCESOS"><td>COMANDOS_PROCESOS</td><td>Comandos de procesos internos del sistema</td><td>Sys</td><td>N/A</td><td>Nueva</td></tr>
 <tr id="COMANDOS_TIPOS_DISPOSITIVOS"><td>COMANDOS_TIPOS_DISPOSITIVOS</td><td></td><td>Config</td><td>Punto Venta</td><td></td></tr>
 <tr id="COMIS_COB_TIPO_CLI"><td>COMIS_COB_TIPO_CLI</td><td>comisiones</td><td></td><td>Comisiones</td><td></td></tr>
 <tr id="COMIS_COB_ZONA"><td>COMIS_COB_ZONA</td><td>comisiones</td><td></td><td>Comisiones</td><td></td></tr>
@@ -391,6 +422,7 @@
 <tr id="CONDICIONES_PAGO_CP"><td>CONDICIONES_PAGO_CP</td><td>condición CXP</td><td>Maestro</td><td>Por Pagar</td><td></td></tr>
 <tr id="CONFIGURACION"><td>CONFIGURACION</td><td></td><td>Config</td><td>Punto Venta</td><td>Ya no existe</td></tr>
 <tr id="CONF_TICKETS_CAJAS"><td>CONF_TICKETS_CAJAS</td><td></td><td>Config</td><td>Punto Venta</td><td></td></tr>
+<tr id="CONF_TICKETS_CAJAS_ENVIO"><td>CONF_TICKETS_CAJAS_ENVIO</td><td>Configuración del envío de tickets de caja (ej. por correo)</td><td>Config</td><td>Punto Venta</td><td>Nueva</td></tr>
 <tr id="CONF_TICKETS_CAJAS_PRNS"><td>CONF_TICKETS_CAJAS_PRNS</td><td></td><td>Config</td><td>Punto Venta</td><td></td></tr>
 <tr id="CONJUNTOS_SUCURSALES"><td>CONJUNTOS_SUCURSALES</td><td></td><td></td><td>Sucursales</td><td></td></tr>
 <tr id="CONJUNTOS_SUCURSALES_DET"><td>CONJUNTOS_SUCURSALES_DET</td><td></td><td></td><td>Sucursales</td><td></td></tr>
@@ -398,7 +430,9 @@
 <tr id="CONSTANCIAS_RET"><td>CONSTANCIAS_RET</td><td>retenciones en¿?</td><td></td><td>Fiscal</td><td></td></tr>
 <tr id="CONTACTOS_CLIENTES"><td>CONTACTOS_CLIENTES</td><td></td><td></td><td>Clientes</td><td></td></tr>
 <tr id="CONTACTOS_CLIENTES_ACCIONES"><td>CONTACTOS_CLIENTES_ACCIONES</td><td></td><td></td><td>Clientes</td><td></td></tr>
+<tr id="CONTEOS_DENOMINACION"><td>CONTEOS_DENOMINACION</td><td>Conteo de billetes y monedas por denominación en los cortes de caja</td><td>Detalle</td><td>Punto Venta</td><td>Nueva</td></tr>
 <tr id="CONTRATOS_LFT"><td>CONTRATOS_LFT</td><td>contratos de nómina, según ley federal del trabajo</td><td>Catalogo</td><td>Nómina</td><td></td></tr>
+<tr id="COSTO_ULT_ENT_SALINI"><td>COSTO_ULT_ENT_SALINI</td><td>Costo de última entrada del saldo inicial</td><td>Saldos</td><td>Inventarios</td><td>Nueva</td></tr>
 <tr id="CUENTAS_BANCARIAS"><td>CUENTAS_BANCARIAS</td><td>cuentas de banco</td><td>Catalogo</td><td>Bancos</td><td></td></tr>
 <tr id="CUENTAS_CO"><td>CUENTAS_CO</td><td>cuentas contables</td><td>Catalogo</td><td>Contabilidad</td><td></td></tr>
 <tr id="CUENTAS_CO_DIOT"><td>CUENTAS_CO_DIOT</td><td></td><td>Catalogo</td><td>Contabilidad</td><td></td></tr>
@@ -406,11 +440,15 @@
 <tr id="DATOS_ADICIONALES"><td>DATOS_ADICIONALES</td><td>Claves SAT asignadas a Artículos</td><td></td><td>General</td><td></td></tr>
 <tr id="DEPOSITOS_CC"><td>DEPOSITOS_CC</td><td>Depósitos de Cxc</td><td></td><td>Por Cobrar</td><td></td></tr>
 <tr id="DEPOSITOS_CC_DET"><td>DEPOSITOS_CC_DET</td><td>Liga DOCTOS_CC con DEPOSITOS_CC</td><td></td><td>Por Cobrar</td><td></td></tr>
+<tr id="DEPTOS_ACTIVOS_FIJOS"><td>DEPTOS_ACTIVOS_FIJOS</td><td>Departamentos de activos fijos</td><td>Catalogo</td><td>Contabilidad</td><td>Nueva</td></tr>
 <tr id="DEPTOS_CO"><td>DEPTOS_CO</td><td>centros de costo contabilidad</td><td>Catalogo</td><td>Contabilidad</td><td></td></tr>
 <tr id="DEPTOS_NO"><td>DEPTOS_NO</td><td>departamentos de nómina</td><td>Catalogo</td><td>Nómina</td><td></td></tr>
 <tr id="DERECHOS_ELEM_CAT_USUARIOS"><td>DERECHOS_ELEM_CAT_USUARIOS</td><td></td><td></td><td>General</td><td></td></tr>
 <tr id="DERECHOS_ELEM_CAT_USU_DET"><td>DERECHOS_ELEM_CAT_USU_DET</td><td></td><td></td><td>General</td><td></td></tr>
 <tr id="DESCRIP_POLIZAS"><td>DESCRIP_POLIZAS</td><td></td><td></td><td>Nómina</td><td></td></tr>
+<tr id="DESGLOSE_COSTOS_DOCTOS_CM_DET"><td>DESGLOSE_COSTOS_DOCTOS_CM_DET</td><td>Desglose de costos en el detalle de compras</td><td>Detalle</td><td>Compras</td><td>Nueva</td></tr>
+<tr id="DESGLOSE_COSTOS_DOCTOS_CP"><td>DESGLOSE_COSTOS_DOCTOS_CP</td><td>Desglose de costos en documentos de Cuentas por Pagar</td><td>Detalle</td><td>Por Pagar</td><td>Nueva</td></tr>
+<tr id="DESGLOSE_COSTOS_DOCTOS_IN_DET"><td>DESGLOSE_COSTOS_DOCTOS_IN_DET</td><td>Desglose de costos en el detalle de inventarios</td><td>Detalle</td><td>Inventarios</td><td>Nueva</td></tr>
 <tr id="DESGLOSE_EN_DISCRETOS"><td>DESGLOSE_EN_DISCRETOS</td><td>Series en los movimientos</td><td></td><td>Inventarios</td><td></td></tr>
 <tr id="DESGLOSE_EN_DISCRETOS_CM"><td>DESGLOSE_EN_DISCRETOS_CM</td><td>Series en los movimientos de compras</td><td></td><td>Compras</td><td></td></tr>
 <tr id="DESGLOSE_EN_DISCRETOS_INVFIS"><td>DESGLOSE_EN_DISCRETOS_INVFIS</td><td>Series en los movimientos de inventario físico</td><td></td><td>Inventarios</td><td></td></tr>
@@ -418,9 +456,13 @@
 <tr id="DESGLOSE_EN_DISCRETOS_TRAS_IN"><td>DESGLOSE_EN_DISCRETOS_TRAS_IN</td><td>Series en los movimientos en traspasos de inventarios</td><td></td><td>Traspasos</td><td></td></tr>
 <tr id="DESGLOSE_EN_DISCRETOS_VE"><td>DESGLOSE_EN_DISCRETOS_VE</td><td>Series en los movimientos de Ventas</td><td></td><td>Ventas</td><td></td></tr>
 <tr id="DESGLOSE_EN_PEDIMENTOS"><td>DESGLOSE_EN_PEDIMENTOS</td><td></td><td></td><td>Inventarios</td><td></td></tr>
+<tr id="DESGLOSE_EN_PEDIMENTOS_PV"><td>DESGLOSE_EN_PEDIMENTOS_PV</td><td>Pedimentos en los movimientos del Punto de Venta</td><td>Detalle</td><td>Punto Venta</td><td>Nueva</td></tr>
+<tr id="DESGLOSE_EN_PEDIMENTOS_VE"><td>DESGLOSE_EN_PEDIMENTOS_VE</td><td>Pedimentos en los movimientos de Ventas</td><td>Detalle</td><td>Ventas</td><td>Nueva</td></tr>
+<tr id="DIAS_INHABILES"><td>DIAS_INHABILES</td><td>Días inhábiles</td><td>Config</td><td>Nómina</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
 <tr id="DIRS_CLIENTES"><td>DIRS_CLIENTES</td><td>Sucursales y direcciones de consignatarios de clientes</td><td>Catalogo</td><td>Clientes</td><td></td></tr>
 <tr id="DISPOSITIVOS"><td>DISPOSITIVOS</td><td></td><td>Config</td><td>General</td><td></td></tr>
 <tr id="DISPOSITIVOS_CAJAS"><td>DISPOSITIVOS_CAJAS</td><td></td><td>Config</td><td>General</td><td></td></tr>
+<tr id="DISPOSITIVOS_CONTROL_ASIST"><td>DISPOSITIVOS_CONTROL_ASIST</td><td>Dispositivos de control de asistencia (checadores)</td><td>Config</td><td>Nómina</td><td>Nueva</td></tr>
 <tr id="DOCTOS_BA"><td>DOCTOS_BA</td><td>Al parecer es el detalle y no hay cabecero ¿?</td><td>Mov</td><td>Bancos</td><td></td></tr>
 <tr id="DOCTOS_BA_INFO_BAN"><td>DOCTOS_BA_INFO_BAN</td><td>Info bancaria fiscal</td><td>Mov</td><td>Bancos</td><td></td></tr>
 <tr id="DOCTOS_CC"><td>DOCTOS_CC</td><td>Cuentas por Cobrar, CXC</td><td>Mov</td><td>Por Cobrar</td><td></td></tr>
@@ -441,6 +483,7 @@
 <tr id="DOCTOS_CP"><td>DOCTOS_CP</td><td>Cuentas por Pagar, CXP</td><td>Mov</td><td>Por Pagar</td><td></td></tr>
 <tr id="DOCTOS_CP_INFO_BAN"><td>DOCTOS_CP_INFO_BAN</td><td>¿? no trae info</td><td></td><td>Por Pagar</td><td></td></tr>
 <tr id="DOCTOS_ENTRE_SIS"><td>DOCTOS_ENTRE_SIS</td><td>Origen y destino de los documentos entre módulos</td><td></td><td>General</td><td></td></tr>
+<tr id="DOCTOS_FTE_DET"><td>DOCTOS_FTE_DET</td><td>¿?</td><td>Detalle</td><td>¿?</td><td>Nueva</td></tr>
 <tr id="DOCTOS_IN"><td>DOCTOS_IN</td><td>Inventarios</td><td>Mov</td><td>Inventarios</td><td></td></tr>
 <tr id="DOCTOS_INVFIS"><td>DOCTOS_INVFIS</td><td>Inventario Fisico</td><td>Mov</td><td>Inventarios</td><td></td></tr>
 <tr id="DOCTOS_INVFIS_DET"><td>DOCTOS_INVFIS_DET</td><td>Inventario Fisico Detalle</td><td>Detalle</td><td>Inventarios</td><td></td></tr>
@@ -452,6 +495,7 @@
 <tr id="DOCTOS_PV_COBROS"><td>DOCTOS_PV_COBROS</td><td></td><td></td><td>Punto Venta</td><td></td></tr>
 <tr id="DOCTOS_PV_COBROS_REFER"><td>DOCTOS_PV_COBROS_REFER</td><td></td><td></td><td>Punto Venta</td><td></td></tr>
 <tr id="DOCTOS_PV_DET"><td>DOCTOS_PV_DET</td><td>Punto de Venta Detalle</td><td>Detalle</td><td>Punto Venta</td><td></td></tr>
+<tr id="DOCTOS_PV_DET_POLS_DSCTOS"><td>DOCTOS_PV_DET_POLS_DSCTOS</td><td>Políticas de descuento aplicadas en el detalle del Punto de Venta</td><td>Lateral</td><td>Punto Venta</td><td>Nueva</td></tr>
 <tr id="DOCTOS_PV_DET_TRAN_ELECT"><td>DOCTOS_PV_DET_TRAN_ELECT</td><td></td><td>Detalle</td><td>Punto Venta</td><td></td></tr>
 <tr id="DOCTOS_PV_LIGAS"><td>DOCTOS_PV_LIGAS</td><td>es como Aplica</td><td></td><td>Punto Venta</td><td></td></tr>
 <tr id="DOCTOS_PV_LIGAS_DET"><td>DOCTOS_PV_LIGAS_DET</td><td>es como AplicaID</td><td></td><td>Punto Venta</td><td></td></tr>
@@ -467,6 +511,7 @@
 <tr id="DOCTOS_VE"><td>DOCTOS_VE</td><td>Ventas</td><td>Mov</td><td>Ventas</td><td></td></tr>
 <tr id="DOCTOS_VE_CAMPOS_ADDENDA"><td>DOCTOS_VE_CAMPOS_ADDENDA</td><td></td><td></td><td>Ventas</td><td></td></tr>
 <tr id="DOCTOS_VE_DET"><td>DOCTOS_VE_DET</td><td>Ventas Detalle</td><td>Detalle</td><td>Ventas</td><td></td></tr>
+<tr id="DOCTOS_VE_DET_POLS_DSCTOS"><td>DOCTOS_VE_DET_POLS_DSCTOS</td><td>Políticas de descuento aplicadas en el detalle de Ventas</td><td>Lateral</td><td>Ventas</td><td>Nueva</td></tr>
 <tr id="DOCTOS_VE_LIGAS"><td>DOCTOS_VE_LIGAS</td><td>es como Aplica</td><td></td><td>Ventas</td><td></td></tr>
 <tr id="DOCTOS_VE_LIGAS_DET"><td>DOCTOS_VE_LIGAS_DET</td><td>es como AplicaID</td><td></td><td>Ventas</td><td></td></tr>
 <tr id="DSCTOS_ARTCLI_ARTS"><td>DSCTOS_ARTCLI_ARTS</td><td>descuentos</td><td></td><td>Reglas</td><td></td></tr>
@@ -507,13 +552,21 @@
 <tr id="EXCEP_EMPLEADOS_DET"><td>EXCEP_EMPLEADOS_DET</td><td>Excepciones de la Nomina Detalle</td><td>Detalle</td><td>Nómina</td><td></td></tr>
 <tr id="EXCEP_GENERALES"><td>EXCEP_GENERALES</td><td>Excepciones Generales de la Nomina</td><td></td><td>Nómina</td><td></td></tr>
 <tr id="EXIS_DISCRETOS"><td>EXIS_DISCRETOS</td><td>Existencias de las series</td><td>Resumen</td><td>Inventarios</td><td></td></tr>
+<tr id="FC_CONSULTAS_SQL"><td>FC_CONSULTAS_SQL</td><td>Consultas SQL de los tableros internos de Microsip</td><td>Config</td><td>Indicadores clave</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
+<tr id="FC_PANELES"><td>FC_PANELES</td><td>Paneles de los tableros internos</td><td>Config</td><td>Indicadores clave</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
+<tr id="FC_PANELES_TABLERO"><td>FC_PANELES_TABLERO</td><td>Paneles asignados a cada tablero</td><td>Config</td><td>Indicadores clave</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
+<tr id="FC_PARAMETROS_PANELES_USUARIO"><td>FC_PARAMETROS_PANELES_USUARIO</td><td>Parámetros de los paneles por usuario</td><td>Config</td><td>Indicadores clave</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
+<tr id="FC_TABLEROS"><td>FC_TABLEROS</td><td>Tableros internos de Microsip</td><td>Config</td><td>Indicadores clave</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
+<tr id="FC_VERSIONES"><td>FC_VERSIONES</td><td>Versiones de los tableros internos</td><td>Sys</td><td>Indicadores clave</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
 <tr id="FECHAS_BASE_COSTOS"><td>FECHAS_BASE_COSTOS</td><td></td><td></td><td>Inventarios</td><td></td></tr>
+<tr id="FIGURAS_TRANSPORTE_CARTA_P"><td>FIGURAS_TRANSPORTE_CARTA_P</td><td>Figuras de transporte (operadores, propietarios) de Carta Porte</td><td>Catalogo</td><td>Ventas</td><td>Nueva</td></tr>
 <tr id="FOLIOS_CAJAS"><td>FOLIOS_CAJAS</td><td>Consecutivos</td><td>Config</td><td>Punto Venta</td><td></td></tr>
 <tr id="FOLIOS_COMPRAS"><td>FOLIOS_COMPRAS</td><td>Consecutivos</td><td>Config</td><td>Compras</td><td></td></tr>
 <tr id="FOLIOS_CONCEPTOS"><td>FOLIOS_CONCEPTOS</td><td></td><td></td><td>General</td><td></td></tr>
 <tr id="FOLIOS_FISCALES"><td>FOLIOS_FISCALES</td><td>Consecutivos</td><td>Config</td><td>General</td><td></td></tr>
 <tr id="FOLIOS_VENTAS"><td>FOLIOS_VENTAS</td><td>Consecutivos</td><td>Config</td><td>Ventas</td><td></td></tr>
 <tr id="FORMAS_COBRO"><td>FORMAS_COBRO</td><td>Formas de Cobro del Punto de Venta</td><td>Maestro</td><td>Punto Venta</td><td></td></tr>
+<tr id="FORMAS_COBRO_ACTIVADORAS"><td>FORMAS_COBRO_ACTIVADORAS</td><td>Formas de cobro que activan una regla (ej. promoción o descuento)</td><td>Config</td><td>Punto Venta</td><td>Nueva</td></tr>
 <tr id="FORMAS_COBRO_CC"><td>FORMAS_COBRO_CC</td><td>Formas de Cobro de CXC</td><td>Maestro</td><td>Por Cobrar</td><td></td></tr>
 <tr id="FORMAS_COBRO_CLIENTES"><td>FORMAS_COBRO_CLIENTES</td><td>Relación formas de cobro con clientes</td><td>Lateral</td><td>Clientes</td><td></td></tr>
 <tr id="FORMAS_COBRO_DENOM"><td>FORMAS_COBRO_DENOM</td><td>Denominaciones de los billetes y monedas</td><td>Config</td><td>Por Cobrar</td><td></td></tr>
@@ -534,8 +587,10 @@
 <tr id="GRUPOS_PAGOS_ELECT"><td>GRUPOS_PAGOS_ELECT</td><td></td><td></td><td>Bancos</td><td></td></tr>
 <tr id="GRUPOS_POLIZAS_PERIOD_CO"><td>GRUPOS_POLIZAS_PERIOD_CO</td><td></td><td></td><td>Contabilidad</td><td></td></tr>
 <tr id="GRUPOS_RUTAS"><td>GRUPOS_RUTAS</td><td>Clasificador</td><td></td><td>Rutas</td><td></td></tr>
+<tr id="GTT_DOCTOS_RELACIONADOS"><td>GTT_DOCTOS_RELACIONADOS</td><td>Tabla temporal de documentos relacionados</td><td>Sys</td><td>N/A</td><td>Nueva</td></tr>
 <tr id="GTT_PROCESOS"><td>GTT_PROCESOS</td><td></td><td></td><td>¿?</td><td></td></tr>
 <tr id="HISTORIA_CAMBIARIA"><td>HISTORIA_CAMBIARIA</td><td></td><td>Lateral</td><td>General</td><td></td></tr>
+<tr id="HOJAS_TRABAJO_CO"><td>HOJAS_TRABAJO_CO</td><td>Hojas de trabajo de contabilidad</td><td>Config</td><td>Contabilidad</td><td>Nueva</td></tr>
 <tr id="IDS_CONVER"><td>IDS_CONVER</td><td></td><td></td><td>N/A</td><td></td></tr>
 <tr id="IMAGENES_ACTIVOS_FIJOS"><td>IMAGENES_ACTIVOS_FIJOS</td><td></td><td>Lateral</td><td>Activos Fijos</td><td></td></tr>
 <tr id="IMAGENES_ARTICULOS"><td>IMAGENES_ARTICULOS</td><td></td><td>Lateral</td><td>Artículos</td><td></td></tr>
@@ -544,6 +599,7 @@
 <tr id="IMAGENES_CLIENTES"><td>IMAGENES_CLIENTES</td><td></td><td>Lateral</td><td>Clientes</td><td></td></tr>
 <tr id="IMAGENES_EMPLEADOS"><td>IMAGENES_EMPLEADOS</td><td></td><td>Lateral</td><td>Personal</td><td></td></tr>
 <tr id="IMAGENES_PROVEEDORES"><td>IMAGENES_PROVEEDORES</td><td></td><td>Lateral</td><td>Proveedores</td><td></td></tr>
+<tr id="IMAGENES_PUB_MER_LIB"><td>IMAGENES_PUB_MER_LIB</td><td>Imágenes de las publicaciones de Mercado Libre</td><td>Lateral</td><td>Sync-e</td><td>Nueva</td></tr>
 <tr id="IMPORTES_DOCTOS_CC"><td>IMPORTES_DOCTOS_CC</td><td>Cuentas por Cobrar Detalle</td><td>Detalle</td><td>Por Cobrar</td><td></td></tr>
 <tr id="IMPORTES_DOCTOS_CC_IMPTOS"><td>IMPORTES_DOCTOS_CC_IMPTOS</td><td>Cuentas por Cobrar Impuestos</td><td>Impuestos</td><td>Por Cobrar</td><td></td></tr>
 <tr id="IMPORTES_DOCTOS_CP"><td>IMPORTES_DOCTOS_CP</td><td>Cuentas por Pagar Detalle</td><td>Detalle</td><td>Por Pagar</td><td></td></tr>
@@ -568,6 +624,9 @@
 <tr id="INPC"><td>INPC</td><td></td><td></td><td>Nómina</td><td></td></tr>
 <tr id="JUEGOS_A_ENSAMBLAR"><td>JUEGOS_A_ENSAMBLAR</td><td></td><td></td><td>Artículos</td><td></td></tr>
 <tr id="JUEGOS_DET"><td>JUEGOS_DET</td><td>Relación Juego--&gt;Componente</td><td></td><td>Artículos</td><td></td></tr>
+<tr id="KPIS"><td>KPIS</td><td>Indicadores (KPIs)</td><td>Config</td><td>Indicadores clave</td><td>Nueva</td></tr>
+<tr id="KPIS_DETALLE"><td>KPIS_DETALLE</td><td>Detalle de los indicadores (KPIs)</td><td>Detalle</td><td>Indicadores clave</td><td>Nueva</td></tr>
+<tr id="KPIS_FECHAS_REPROCESO"><td>KPIS_FECHAS_REPROCESO</td><td>Fechas de reproceso de los indicadores</td><td>Sys</td><td>Indicadores clave</td><td>Nueva</td></tr>
 <tr id="LEYENDAS_FISCALES"><td>LEYENDAS_FISCALES</td><td></td><td></td><td>General</td><td></td></tr>
 <tr id="LEYENDAS_FISCALES_DOCTOS"><td>LEYENDAS_FISCALES_DOCTOS</td><td></td><td></td><td>General</td><td></td></tr>
 <tr id="LIBRES_ACT_FIJOS"><td>LIBRES_ACT_FIJOS</td><td>Campos particulares Activos Fijos</td><td>Campo Particular</td><td>Activos Fijos</td><td></td></tr>
@@ -575,8 +634,10 @@
 <tr id="LIBRES_CARGOS_CC"><td>LIBRES_CARGOS_CC</td><td></td><td>Campo Particular</td><td>Por Cobrar</td><td></td></tr>
 <tr id="LIBRES_CARGOS_CP"><td>LIBRES_CARGOS_CP</td><td></td><td>Campo Particular</td><td>Por Pagar</td><td></td></tr>
 <tr id="LIBRES_CARGOS_PER_CC"><td>LIBRES_CARGOS_PER_CC</td><td></td><td>Campo Particular</td><td>Por Cobrar</td><td></td></tr>
+<tr id="LIBRES_CENTROS_COSTO"><td>LIBRES_CENTROS_COSTO</td><td>Campos libres centros de costo</td><td>Campo Particular</td><td>Ventas / Compras / Inventarios / Por Cobrar / Por Pagar / Nómina</td><td>Nueva</td></tr>
 <tr id="LIBRES_CLIENTES"><td>LIBRES_CLIENTES</td><td></td><td>Campo Particular</td><td>Clientes</td><td></td></tr>
 <tr id="LIBRES_COM_CM"><td>LIBRES_COM_CM</td><td>Campos libres factura de compra</td><td>Campo Particular</td><td>Compras</td><td></td></tr>
+<tr id="LIBRES_COT_PV"><td>LIBRES_COT_PV</td><td>Campos libres cotizaciones del Punto de Venta</td><td>Campo Particular</td><td>Punto Venta</td><td>Nueva</td></tr>
 <tr id="LIBRES_COT_VE"><td>LIBRES_COT_VE</td><td>Campos libres cotizaciones de venta</td><td>Campo Particular</td><td>Ventas</td><td></td></tr>
 <tr id="LIBRES_CREDITOS_CC"><td>LIBRES_CREDITOS_CC</td><td></td><td>Campo Particular</td><td>Por Cobrar</td><td></td></tr>
 <tr id="LIBRES_CREDITOS_CP"><td>LIBRES_CREDITOS_CP</td><td></td><td>Campo Particular</td><td>Por Pagar</td><td></td></tr>
@@ -586,6 +647,7 @@
 <tr id="LIBRES_DEVFAC_VE"><td>LIBRES_DEVFAC_VE</td><td>Campos libres devolución factura</td><td>Campo Particular</td><td>Ventas</td><td></td></tr>
 <tr id="LIBRES_DEVREC_CM"><td>LIBRES_DEVREC_CM</td><td>Campos libres devolución de recepción de compra</td><td>Campo Particular</td><td>Compras</td><td></td></tr>
 <tr id="LIBRES_DEVREM_VE"><td>LIBRES_DEVREM_VE</td><td>Campos libres devolución remisión</td><td>Campo Particular</td><td>Ventas</td><td></td></tr>
+<tr id="LIBRES_DEV_VTA_PV"><td>LIBRES_DEV_VTA_PV</td><td>Campos libres devoluciones de venta del Punto de Venta</td><td>Campo Particular</td><td>Punto Venta</td><td>Nueva</td></tr>
 <tr id="LIBRES_EMPLEADOS"><td>LIBRES_EMPLEADOS</td><td></td><td>Campo Particular</td><td>Personal</td><td></td></tr>
 <tr id="LIBRES_ENTRADAS_IN"><td>LIBRES_ENTRADAS_IN</td><td>Campos libres entradas de inventario</td><td>Campo Particular</td><td>Inventarios</td><td></td></tr>
 <tr id="LIBRES_FAC_VE"><td>LIBRES_FAC_VE</td><td>Campos libres facturas</td><td>Campo Particular</td><td>Ventas</td><td></td></tr>
@@ -598,6 +660,7 @@
 <tr id="LIBRES_REC_CM"><td>LIBRES_REC_CM</td><td>Campos libres recepciones de compra</td><td>Campo Particular</td><td>Compras</td><td></td></tr>
 <tr id="LIBRES_REM_VE"><td>LIBRES_REM_VE</td><td>Campos libres remisiones</td><td>Campo Particular</td><td>Ventas</td><td></td></tr>
 <tr id="LIBRES_SALIDAS_IN"><td>LIBRES_SALIDAS_IN</td><td>Campos libres salidas de inventario</td><td>Campo Particular</td><td>Inventarios</td><td></td></tr>
+<tr id="LIBRES_VTA_PV"><td>LIBRES_VTA_PV</td><td>Campos libres ventas del Punto de Venta</td><td>Campo Particular</td><td>Punto Venta</td><td>Nueva</td></tr>
 <tr id="LINEAS_ARTICULOS"><td>LINEAS_ARTICULOS</td><td>Clasificador Líneas</td><td>Catalogo</td><td>Artículos</td><td></td></tr>
 <tr id="LINEAS_ARTICULOS_WEB"><td>LINEAS_ARTICULOS_WEB</td><td>Shopify¿?</td><td></td><td>Artículos</td><td></td></tr>
 <tr id="LISTAS_ATRIBUTOS"><td>LISTAS_ATRIBUTOS</td><td>Valores de los campos libres tipo lista</td><td></td><td>General</td><td></td></tr>
@@ -669,6 +732,7 @@
 <tr id="MG_TRABAJOS"><td>MG_TRABAJOS</td><td></td><td></td><td>Manufactura</td><td>Exsim</td></tr>
 <tr id="MG_TRABAJOS_DET"><td>MG_TRABAJOS_DET</td><td></td><td></td><td>Manufactura</td><td>Exsim</td></tr>
 <tr id="MONEDAS"><td>MONEDAS</td><td></td><td>Maestro</td><td>General</td><td></td></tr>
+<tr id="MOTIVOS_CANCELACION"><td>MOTIVOS_CANCELACION</td><td>Motivos de cancelación de CFDI</td><td>Catalogo</td><td>Ventas</td><td>Nueva</td></tr>
 <tr id="MOVTOS_AHORRO_EMP"><td>MOVTOS_AHORRO_EMP</td><td></td><td>Mov</td><td>Nómina</td><td></td></tr>
 <tr id="MOVTOS_CAJAS"><td>MOVTOS_CAJAS</td><td>Apertura/Cierre de Cajas</td><td>Mov</td><td>Punto Venta</td><td></td></tr>
 <tr id="MOVTOS_CAJAS_CAJEROS"><td>MOVTOS_CAJAS_CAJEROS</td><td></td><td>Lateral</td><td>Punto Venta</td><td></td></tr>
@@ -679,15 +743,23 @@
 <tr id="NG_VISITAS"><td>NG_VISITAS</td><td>?</td><td></td><td>¿?</td><td></td></tr>
 <tr id="NIVELES_ARTICULOS"><td>NIVELES_ARTICULOS</td><td>Máximo, Minimo y Punto de Reorden en Articulos, a nivel Almacén y Localización</td><td>Lateral</td><td>Artículos</td><td></td></tr>
 <tr id="NOMINAS"><td>NOMINAS</td><td>Nómina</td><td>Mov</td><td>Nómina</td><td></td></tr>
+<tr id="NOTIF_CONF_AGRUPADORES"><td>NOTIF_CONF_AGRUPADORES</td><td>Configuración de notificaciones: agrupadores</td><td>Config</td><td>Administración del sistema</td><td>Nueva</td></tr>
+<tr id="NOTIF_CONF_ELEMENTOS"><td>NOTIF_CONF_ELEMENTOS</td><td>Configuración de notificaciones: elementos</td><td>Config</td><td>Administración del sistema</td><td>Nueva</td></tr>
+<tr id="NOTIF_CONF_EVENTOS"><td>NOTIF_CONF_EVENTOS</td><td>Configuración de notificaciones: eventos</td><td>Config</td><td>Administración del sistema</td><td>Nueva</td></tr>
+<tr id="NOTIF_CONF_EVENTOS_MEDIOS"><td>NOTIF_CONF_EVENTOS_MEDIOS</td><td>Configuración de notificaciones: medios de envío por evento</td><td>Config</td><td>Administración del sistema</td><td>Nueva</td></tr>
 <tr id="OBSERVACIONES_VERIF_ART"><td>OBSERVACIONES_VERIF_ART</td><td></td><td></td><td>Artículos</td><td></td></tr>
+<tr id="OBS_RESUELTAS_TRASPASO_IN"><td>OBS_RESUELTAS_TRASPASO_IN</td><td>Observaciones resueltas en traspasos de inventario</td><td>Lateral</td><td>Inventarios</td><td>Nueva</td></tr>
+<tr id="OBS_RESUELTAS_TRASP_IN_DISC"><td>OBS_RESUELTAS_TRASP_IN_DISC</td><td>Observaciones resueltas de series y lotes en traspasos</td><td>Lateral</td><td>Inventarios</td><td>Nueva</td></tr>
 <tr id="OBS_VERIF_ART_DISCRETOS"><td>OBS_VERIF_ART_DISCRETOS</td><td></td><td></td><td>Artículos</td><td></td></tr>
 <tr id="OFERTAS_MM"><td>OFERTAS_MM</td><td></td><td></td><td>¿?</td><td></td></tr>
 <tr id="OFERTAS_MM_DET"><td>OFERTAS_MM_DET</td><td></td><td></td><td>¿?</td><td></td></tr>
+<tr id="OPERACIONES_ARTICULOS_WEB"><td>OPERACIONES_ARTICULOS_WEB</td><td>Operaciones de artículos en la tienda en línea</td><td>Sys</td><td>Sync-e</td><td>Nueva</td></tr>
 <tr id="PAGOS_NOMINA"><td>PAGOS_NOMINA</td><td>Nómina</td><td></td><td>Nómina</td><td></td></tr>
 <tr id="PAGOS_NOMINA_CANCELADOS"><td>PAGOS_NOMINA_CANCELADOS</td><td>Nómina</td><td></td><td>Nómina</td><td></td></tr>
 <tr id="PAGOS_NOMINA_DET"><td>PAGOS_NOMINA_DET</td><td>Nómina</td><td>Detalle</td><td>Nómina</td><td></td></tr>
 <tr id="PAGOS_NOMINA_VAC"><td>PAGOS_NOMINA_VAC</td><td>Nómina</td><td></td><td>Nómina</td><td></td></tr>
 <tr id="PAISES"><td>PAISES</td><td></td><td>Maestro</td><td>General</td><td></td></tr>
+<tr id="PARAMETROS_REPORTES_CONFIG"><td>PARAMETROS_REPORTES_CONFIG</td><td>Parámetros guardados de los reportes</td><td>Config</td><td>N/A</td><td>Nueva</td></tr>
 <tr id="PEDIDOS_WEB"><td>PEDIDOS_WEB</td><td>Para Shopify¿?</td><td></td><td>Ventas</td><td></td></tr>
 <tr id="PEDIMENTOS"><td>PEDIMENTOS</td><td>Pedimentos</td><td></td><td>Inventarios</td><td></td></tr>
 <tr id="PERFILES_DIAS_INVENTARIO"><td>PERFILES_DIAS_INVENTARIO</td><td></td><td></td><td>Planeador</td><td></td></tr>
@@ -705,6 +777,7 @@
 <tr id="PLAZOS_COND_PAG_CP"><td>PLAZOS_COND_PAG_CP</td><td>Plazo de Pago en Cuentas por Pagar</td><td></td><td>Por Pagar</td><td></td></tr>
 <tr id="POLITICAS_COMISIONES_COBRADORES"><td>POLITICAS_COMISIONES_COBRADORES</td><td>Políticas</td><td></td><td>Comisiones</td><td></td></tr>
 <tr id="POLITICAS_COMISIONES_VENDEDORES"><td>POLITICAS_COMISIONES_VENDEDORES</td><td>Políticas</td><td></td><td>Comisiones</td><td></td></tr>
+<tr id="POLITICAS_DSCTOS_APLICADAS"><td>POLITICAS_DSCTOS_APLICADAS</td><td>Políticas de descuento aplicadas</td><td>Lateral</td><td>Punto Venta</td><td>Nueva</td></tr>
 <tr id="POLITICAS_DSCTOS_ART_CLI"><td>POLITICAS_DSCTOS_ART_CLI</td><td>Políticas</td><td></td><td>Precios</td><td></td></tr>
 <tr id="POLITICAS_DSCTOS_MAXIMOS"><td>POLITICAS_DSCTOS_MAXIMOS</td><td>Políticas</td><td></td><td>Precios</td><td></td></tr>
 <tr id="POLITICAS_DSCTOS_PROMOCION"><td>POLITICAS_DSCTOS_PROMOCION</td><td>Políticas</td><td></td><td>Precios</td><td></td></tr>
@@ -725,16 +798,22 @@
 <tr id="PRECIOS_PROV"><td>PRECIOS_PROV</td><td>Cabeceros de listas de precios de proveedores</td><td></td><td>Precios</td><td></td></tr>
 <tr id="PRESTAMOS_EMP"><td>PRESTAMOS_EMP</td><td>Préstamos al Personal</td><td></td><td>Nómina</td><td></td></tr>
 <tr id="PRESUPUESTOS"><td>PRESUPUESTOS</td><td>Presupuesto Contable a 12 periodos</td><td></td><td>Contabilidad</td><td></td></tr>
+<tr id="PRESUPUESTOS_CENTRO_COSTO"><td>PRESUPUESTOS_CENTRO_COSTO</td><td>Presupuestos por centro de costo</td><td>Mov</td><td>Ventas / Compras / Inventarios / Por Cobrar / Por Pagar / Nómina</td><td>Nueva</td></tr>
 <tr id="PROMOCIONES_TIPOS_TARJETAS"><td>PROMOCIONES_TIPOS_TARJETAS</td><td></td><td></td><td>Punto Venta</td><td>Ya no existe</td></tr>
 <tr id="PRORRATEOS_DET"><td>PRORRATEOS_DET</td><td>¿?</td><td></td><td>General</td><td></td></tr>
 <tr id="PROVEEDORES"><td>PROVEEDORES</td><td></td><td>Catalogo</td><td>Proveedores</td><td></td></tr>
+<tr id="PUBLICACIONES_MER_LIB"><td>PUBLICACIONES_MER_LIB</td><td>Publicaciones de artículos en Mercado Libre</td><td>Catalogo</td><td>Sync-e</td><td>Nueva</td></tr>
+<tr id="PUBLICACIONES_MER_LIB_VAR_ARTS"><td>PUBLICACIONES_MER_LIB_VAR_ARTS</td><td>Variantes de artículos en las publicaciones de Mercado Libre</td><td>Detalle</td><td>Sync-e</td><td>Nueva</td></tr>
 <tr id="PUESTOS_NO"><td>PUESTOS_NO</td><td>Puestos</td><td></td><td>Nómina</td><td></td></tr>
 <tr id="RAZONES_VIS_INEF"><td>RAZONES_VIS_INEF</td><td>Clasificador</td><td></td><td>Visitas</td><td></td></tr>
 <tr id="RECORDATORIOS"><td>RECORDATORIOS</td><td>Mensajes¿?</td><td>Config</td><td>General</td><td></td></tr>
 <tr id="REDONDEO_PRECIOS"><td>REDONDEO_PRECIOS</td><td></td><td>Config</td><td>Precios</td><td></td></tr>
+<tr id="REGISTROS_ASISTENCIA"><td>REGISTROS_ASISTENCIA</td><td>Registros de asistencia (checadas)</td><td>Mov</td><td>Nómina</td><td>Nueva</td></tr>
 <tr id="REGISTRY"><td>REGISTRY</td><td></td><td>Sys</td><td>N/A</td><td></td></tr>
 <tr id="REG_PATRONALES"><td>REG_PATRONALES</td><td></td><td></td><td>Nómina</td><td></td></tr>
+<tr id="REMOLQUES_CARTA_P"><td>REMOLQUES_CARTA_P</td><td>Remolques de Carta Porte</td><td>Catalogo</td><td>Ventas</td><td>Nueva</td></tr>
 <tr id="REPOSITORIO_CFDI"><td>REPOSITORIO_CFDI</td><td></td><td></td><td>Fiscal</td><td></td></tr>
+<tr id="REPOSITORIO_CFDI_CONCILIACION"><td>REPOSITORIO_CFDI_CONCILIACION</td><td>Conciliación del repositorio de CFDI</td><td>Lateral</td><td>Contabilidad</td><td>Nueva</td></tr>
 <tr id="REST_VTA_FORMA_COB"><td>REST_VTA_FORMA_COB</td><td></td><td></td><td>Restaurantes</td><td></td></tr>
 <tr id="REST_VTA_FORMA_COB_ART"><td>REST_VTA_FORMA_COB_ART</td><td></td><td></td><td>Restaurantes</td><td></td></tr>
 <tr id="REST_VTA_FORMA_COB_CLASIF"><td>REST_VTA_FORMA_COB_CLASIF</td><td></td><td></td><td>Restaurantes</td><td></td></tr>
@@ -763,15 +842,23 @@
 <tr id="SALDOS_IN"><td>SALDOS_IN</td><td>acumulado</td><td>Saldos</td><td>Inventarios</td><td></td></tr>
 <tr id="SEMAFOROS"><td>SEMAFOROS</td><td></td><td></td><td>N/A</td><td></td></tr>
 <tr id="SESIONES_SUCURSALES"><td>SESIONES_SUCURSALES</td><td></td><td></td><td>General</td><td></td></tr>
+<tr id="SNUBE_CMDS_AGENTE_DOCS_DET"><td>SNUBE_CMDS_AGENTE_DOCS_DET</td><td>Detalle de comandos del agente de sincronización por documento</td><td>Sys</td><td>SICS-Agente matriz (Compatible con AS)</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
 <tr id="SNUBE_COMANDOS_AGENTE"><td>SNUBE_COMANDOS_AGENTE</td><td></td><td></td><td>Sincronización</td><td></td></tr>
+<tr id="SNUBE_COMANDOS_AGENTE_DOCS"><td>SNUBE_COMANDOS_AGENTE_DOCS</td><td>Comandos del agente de sincronización por documento</td><td>Sys</td><td>SICS-Agente matriz (Compatible con AS)</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
 <tr id="SNUBE_CONCILIACION_INFO"><td>SNUBE_CONCILIACION_INFO</td><td></td><td></td><td>Sincronización</td><td></td></tr>
 <tr id="SNUBE_EVENTOS_TEMP"><td>SNUBE_EVENTOS_TEMP</td><td></td><td></td><td>Sincronización</td><td></td></tr>
+<tr id="SNUBE_GTT_CMDS_PROPS_ADIC"><td>SNUBE_GTT_CMDS_PROPS_ADIC</td><td>Tabla temporal de propiedades adicionales de los comandos de sincronización</td><td>Sys</td><td>SICS-Agente matriz (Compatible con AS)</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
 <tr id="SNUBE_GTT_EVENTOS"><td>SNUBE_GTT_EVENTOS</td><td></td><td></td><td>Sincronización</td><td></td></tr>
 <tr id="SNUBE_MAPEOS"><td>SNUBE_MAPEOS</td><td></td><td></td><td>Sincronización</td><td></td></tr>
+<tr id="SNUBE_SEMAFOROS"><td>SNUBE_SEMAFOROS</td><td>Semáforos (bloqueos) de la sincronización</td><td>Sys</td><td>SICS-Agente matriz (Compatible con AS)</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
+<tr id="SNUBE_SEMAFOROS_EXPIRADOS"><td>SNUBE_SEMAFOROS_EXPIRADOS</td><td>Semáforos de sincronización expirados</td><td>Sys</td><td>SICS-Agente matriz (Compatible con AS)</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
 <tr id="SNUBE_SUCURSALES"><td>SNUBE_SUCURSALES</td><td></td><td></td><td>Sincronización</td><td></td></tr>
 <tr id="SNUBE_SUCURSALES_CONSULTAS"><td>SNUBE_SUCURSALES_CONSULTAS</td><td></td><td></td><td>Sincronización</td><td></td></tr>
 <tr id="SNUBE_SUCURSALES_DISPERSION"><td>SNUBE_SUCURSALES_DISPERSION</td><td></td><td></td><td>Sincronización</td><td></td></tr>
 <tr id="SNUBE_SUCURSALES_LLAVES"><td>SNUBE_SUCURSALES_LLAVES</td><td></td><td></td><td>Sincronización</td><td></td></tr>
+<tr id="SNUBE_TRIGGERS"><td>SNUBE_TRIGGERS</td><td>Triggers de la sincronización</td><td>Sys</td><td>SICS-Agente matriz (Compatible con AS)</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
+<tr id="SOLICITUDES"><td>SOLICITUDES</td><td>¿?</td><td>¿?</td><td>Inventarios</td><td>Nueva · módulo probable, no confirmado por Microsip</td></tr>
+<tr id="SOLICITUDES_CFDI_SAT"><td>SOLICITUDES_CFDI_SAT</td><td>Solicitudes de descarga masiva de CFDI al SAT</td><td>Mov</td><td>Contabilidad / Bancos / Archivo de documentos digitales</td><td>Nueva</td></tr>
 <tr id="SOLICITUDES_TRASPASO_IN"><td>SOLICITUDES_TRASPASO_IN</td><td></td><td>Mov</td><td>Traspasos</td><td></td></tr>
 <tr id="SOLICITUDES_TRASPASO_IN_DET"><td>SOLICITUDES_TRASPASO_IN_DET</td><td></td><td>Detalle</td><td>Traspasos</td><td></td></tr>
 <tr id="SUBCONTRATOS_EMP"><td>SUBCONTRATOS_EMP</td><td></td><td>Config</td><td>Nómina</td><td></td></tr>
@@ -783,6 +870,7 @@
 <tr id="SUCURSALES"><td>SUCURSALES</td><td></td><td>Catalogo</td><td>Sucursales</td><td></td></tr>
 <tr id="SUCURSALES_CATALOGOS"><td>SUCURSALES_CATALOGOS</td><td></td><td>Catalogo</td><td>Sucursales</td><td></td></tr>
 <tr id="SUCURSALES_CATALOGOS_DET"><td>SUCURSALES_CATALOGOS_DET</td><td></td><td>Catalogo</td><td>Sucursales</td><td></td></tr>
+<tr id="SUCURSALES_DESCONECTADAS"><td>SUCURSALES_DESCONECTADAS</td><td>Sucursales desconectadas de la sincronización</td><td>Sys</td><td>Administrador de sucursales (AS)</td><td>Nueva</td></tr>
 <tr id="TABLAS_NO"><td>TABLAS_NO</td><td></td><td>Config</td><td>Nómina</td><td></td></tr>
 <tr id="TABLAS_NO_DET"><td>TABLAS_NO_DET</td><td></td><td>Config</td><td>Nómina</td><td></td></tr>
 <tr id="TARJETAS"><td>TARJETAS</td><td></td><td></td><td>Punto Venta</td><td>Ya no existe</td></tr>
@@ -805,6 +893,9 @@
 <tr id="TRASPASOS_IN_DET"><td>TRASPASOS_IN_DET</td><td></td><td>Detalle</td><td>Traspasos</td><td></td></tr>
 <tr id="TRASPASOS_IN_LIGAS"><td>TRASPASOS_IN_LIGAS</td><td></td><td>Mov</td><td>Traspasos</td><td></td></tr>
 <tr id="TRASPASOS_IN_LIGAS_DET"><td>TRASPASOS_IN_LIGAS_DET</td><td></td><td>Detalle</td><td>Traspasos</td><td></td></tr>
+<tr id="TURNOS"><td>TURNOS</td><td>Turnos de trabajo</td><td>Catalogo</td><td>Nómina</td><td>Nueva</td></tr>
+<tr id="TURNOS_DET"><td>TURNOS_DET</td><td>Detalle de los turnos (horarios por día)</td><td>Detalle</td><td>Nómina</td><td>Nueva</td></tr>
+<tr id="UBICACIONES_CARTA_P"><td>UBICACIONES_CARTA_P</td><td>Ubicaciones de origen y destino de Carta Porte</td><td>Catalogo</td><td>Ventas</td><td>Nueva</td></tr>
 <tr id="ULTIMO_CALCULO_VPD"><td>ULTIMO_CALCULO_VPD</td><td></td><td></td><td>Planeador</td><td></td></tr>
 <tr id="UNIDADES_VENTA"><td>UNIDADES_VENTA</td><td></td><td>Config</td><td>Ventas</td><td></td></tr>
 <tr id="USOS_ANTICIPOS_CC"><td>USOS_ANTICIPOS_CC</td><td>Aplicación de Anticipos Cxc</td><td>Mov</td><td>Por Cobrar</td><td></td></tr>
@@ -816,9 +907,12 @@
 <tr id="USUARIOS_SUCURSALES"><td>USUARIOS_SUCURSALES</td><td></td><td></td><td>Sucursales</td><td></td></tr>
 <tr id="USUARIOS_SUCURSALES_DET"><td>USUARIOS_SUCURSALES_DET</td><td></td><td></td><td>Sucursales</td><td></td></tr>
 <tr id="VACACIONES"><td>VACACIONES</td><td></td><td></td><td>Nómina</td><td></td></tr>
+<tr id="VALORES_ATRIBS_PUB_MER_LIB"><td>VALORES_ATRIBS_PUB_MER_LIB</td><td>Valores de los atributos de las publicaciones de Mercado Libre</td><td>Detalle</td><td>Sync-e</td><td>Nueva</td></tr>
 <tr id="VALORES_ATRIB_ARTS_VARIANTES"><td>VALORES_ATRIB_ARTS_VARIANTES</td><td></td><td></td><td>Artículos</td><td></td></tr>
+<tr id="VALORES_RESIDUALES"><td>VALORES_RESIDUALES</td><td>Valores residuales de activos fijos</td><td>Lateral</td><td>Contabilidad</td><td>Nueva</td></tr>
 <tr id="VARIANTES_ARTS"><td>VARIANTES_ARTS</td><td></td><td></td><td>Artículos</td><td></td></tr>
 <tr id="VARIANTES_ARTS_DET"><td>VARIANTES_ARTS_DET</td><td></td><td></td><td>Artículos</td><td></td></tr>
+<tr id="VEHICULOS_CARTA_P"><td>VEHICULOS_CARTA_P</td><td>Vehículos de Carta Porte</td><td>Catalogo</td><td>Ventas</td><td>Nueva</td></tr>
 <tr id="VENCIMIENTOS_CARGOS_CC"><td>VENCIMIENTOS_CARGOS_CC</td><td>Vencimientos Cuentas por Cobrar</td><td>Detalle</td><td>Por Cobrar</td><td></td></tr>
 <tr id="VENCIMIENTOS_CARGOS_CM"><td>VENCIMIENTOS_CARGOS_CM</td><td>Vencimientos Compras</td><td></td><td>Compras</td><td></td></tr>
 <tr id="VENCIMIENTOS_CARGOS_CP"><td>VENCIMIENTOS_CARGOS_CP</td><td>Vencimientos Cuentas por Pagar</td><td></td><td>Por Pagar</td><td></td></tr>
